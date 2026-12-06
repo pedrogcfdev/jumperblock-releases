@@ -2,6 +2,11 @@
 
 See [Downloads and release notes](https://github.com/pedrogcfdev/jumperblock-releases/releases) for published builds.
 
+## 1.2.1
+
+- Added an official home for JumperBlock downloads, release notes, and support.
+- Moved stable update checks to the public release channel.
+
 ## 1.2.0
 
 - Duplicate a block together with the sequence connected below it, in one edit you can undo.
