@@ -2,6 +2,10 @@
 
 See [Downloads and release notes](https://github.com/pedrogcfdev/jumperblock-releases/releases) for published builds.
 
+## 1.3.2
+
+- The code panel now opens beside the blocks and closes with the same button. Drag the divider to adjust its width while keeping the blocks visible.
+
 ## 1.3.1
 
 - Teacher Mode lists the same categories as the Blocks sidebar, in the same order and language. Hiding a category also hides all of its blocks.
