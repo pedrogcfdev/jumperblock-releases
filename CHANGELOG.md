@@ -2,6 +2,23 @@
 
 See [Downloads and release notes](https://github.com/pedrogcfdev/jumperblock-releases/releases) for published builds.
 
+## 1.4.3
+
+### en-US
+
+- Close workspace tabs with the button beside their names. A confirmation explains what will be removed, and Undo restores the tab and its blocks.
+- Updates show a small window with installation progress and reopen JumperBlock in the verified version.
+
+### pt-BR
+
+- Feche as abas da área de trabalho pelo botão ao lado do nome. A confirmação explica o que será removido, e a opção Desfazer recupera a aba e seus blocos.
+- As atualizações exibem uma pequena janela com o andamento da instalação e reabrem o JumperBlock na versão verificada.
+
+### es
+
+- Cierra las pestañas del área de trabajo con el botón junto a su nombre. La confirmación explica qué se eliminará, y Deshacer restaura la pestaña y sus bloques.
+- Las actualizaciones muestran una pequeña ventana con el progreso de la instalación y vuelven a abrir JumperBlock en la versión verificada.
+
 ## 1.4.2
 
 ### en-US
