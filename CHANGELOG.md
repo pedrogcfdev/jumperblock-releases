@@ -2,6 +2,20 @@
 
 See [Downloads and release notes](https://github.com/pedrogcfdev/jumperblock-releases/releases) for published builds.
 
+## 1.4.7
+
+### en-US
+
+- The serial port list identifies available boards and USB adapters when possible and groups them ahead of other ports. The list stays steady while open, and upload and Serial Monitor keep the chosen port through disconnects and reconnects.
+
+### pt-BR
+
+- A lista de portas seriais identifica placas e adaptadores USB quando possível e os exibe antes das outras portas. A lista fica estável enquanto está aberta, e o envio e o monitor serial mantêm a porta escolhida ao desconectar e reconectar o dispositivo.
+
+### es
+
+- La lista de puertos serie identifica las placas y los adaptadores USB cuando es posible y los muestra antes que los demás puertos. La lista permanece estable mientras está abierta, y la carga y el monitor serie conservan el puerto seleccionado al desconectar y reconectar el dispositivo.
+
 ## 1.4.6
 
 ### en-US
