@@ -2,6 +2,37 @@
 
 See [Downloads and release notes](https://github.com/pedrogcfdev/jumperblock-releases/releases) for published builds.
 
+## 1.4.6
+
+### en-US
+
+- Choose Light, Dim, or Dark in Preferences. The refined palettes improve readability across the workspace, code panel, minimap, comments, and app windows while keeping the familiar block-category colors.
+
+### pt-BR
+
+- Escolha Claro, Atenuado ou Escuro nas preferências. As paletas aprimoram a leitura no workspace, no painel de código, no minimapa, nos comentários e nas janelas do aplicativo, mantendo as cores das categorias de blocos.
+
+### es
+
+- Elige Claro, Tenue u Oscuro en las preferencias. Las paletas mejoran la legibilidad en el espacio de trabajo, el panel de código, el minimapa, los comentarios y las ventanas, y conservan los colores de las categorías de bloques.
+
+## 1.4.5
+
+### en-US
+
+- Teacher Mode groups classroom controls under General, Interface, Files, Available categories, and Hardware.
+- Create one password per session to manage restrictions and protect app exit and update restarts. Export or import settings with a password verifier to set up other computers.
+
+### pt-BR
+
+- O Modo Professor reúne os controles da aula em Geral, Interface, Arquivos, Categorias disponíveis e Hardware.
+- Crie uma senha por sessão para gerenciar as restrições e proteger a saída e o reinício para atualizar. Exporte ou importe as configurações com um verificador de senha para configurar outros computadores.
+
+### es
+
+- El Modo docente reúne los controles del aula en General, Interfaz, Archivos, Categorías disponibles y Hardware.
+- Crea una contraseña por sesión para gestionar las restricciones y proteger el cierre y el reinicio para actualizar. Exporta o importa los ajustes con un verificador de contraseña para configurar otros equipos.
+
 ## 1.4.4
 
 ### en-US
