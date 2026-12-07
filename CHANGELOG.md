@@ -2,6 +2,16 @@
 
 See [Downloads and release notes](https://github.com/pedrogcfdev/jumperblock-releases/releases) for published builds.
 
+## 1.3.1
+
+- Teacher Mode lists the same categories as the Blocks sidebar, in the same order and language. Hiding a category also hides all of its blocks.
+- Saved and imported classroom settings preserve restrictions from earlier versions.
+
+## 1.3.0
+
+- JumperBlock checks for stable updates when it opens and once an hour. An icon at the bottom of the Blocks sidebar appears when a new version is available.
+- Review release notes and save the Windows or Linux installer to a location you choose. The app shows progress, lets you cancel, and verifies the installer before you can open it.
+
 ## 1.2.3
 
 - Use Roll, Pitch, and Yaw in orientation sensor blocks and explain each option in its tooltip.

@@ -32,7 +32,7 @@ Students can progress from sequences and loops to sensor readings, interactive c
 | Windows x64 | Download the `windows-x64.exe` installer.                                              |
 | Linux x64   | Download the `linux-x64.deb` package for Debian, Ubuntu, or a compatible distribution. |
 
-The [latest release](https://github.com/pedrogcfdev/jumperblock-releases/releases/latest) contains both installers and their SHA-256 checksums. Check **Preferences → Check for updates** in the app for stable updates, and see the [changelog](CHANGELOG.md) for release highlights.
+JumperBlock shows a download icon at the bottom of the Blocks sidebar when a stable update is available. You can also check from **Preferences → Check for updates**. The [latest release](https://github.com/pedrogcfdev/jumperblock-releases/releases/latest) contains both installers and their SHA-256 checksums. See the [changelog](CHANGELOG.md) for release highlights.
 
 ## Help shape what comes next
 

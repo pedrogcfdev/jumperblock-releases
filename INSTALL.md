@@ -17,6 +17,8 @@ Run `sha256sum JumperBlock-<version>-linux-x64.deb` to check the package against
 
 ## Updates
 
-Open **Preferences → Check for updates** to check for a newer stable version. If you installed JumperBlock before the move to this download repository, download the current installer here and install it over your existing version once. Subsequent versions can check this repository from the app.
+JumperBlock 1.3.0 and later check for a new stable version at startup and every hour. When the download icon appears at the bottom of the Blocks sidebar, click it to review the release and choose where to save the installer. You can also check from **Preferences → Check for updates**. Open the installer once you are ready to install it.
+
+If your installed version still uses the previous download repository, download the current installer here and install it over your existing version once.
 
 If an install or update fails, include your operating system, JumperBlock version, and the error in a [support request](https://github.com/pedrogcfdev/jumperblock-releases/issues/new/choose).
