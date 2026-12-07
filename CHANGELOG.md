@@ -2,6 +2,26 @@
 
 See [Downloads and release notes](https://github.com/pedrogcfdev/jumperblock-releases/releases) for published builds.
 
+## 1.4.0
+
+### en-US
+
+- Read release notes in the app’s language. Releases without a matching translation show the English notes.
+- Download updates within JumperBlock and choose **Restart and update** when ready. JumperBlock checks for unsaved work before it closes, applies the update, and reopens your saved project.
+- Windows uses its silent installer and supports smaller differential downloads when a matching installer is cached. Debian-based Linux uses the system package manager and can ask for administrator authorization.
+
+### pt-BR
+
+- Leia as novidades no idioma do aplicativo. Quando a tradução da versão não estiver disponível, as notas aparecem em inglês.
+- Baixe atualizações no JumperBlock e selecione **Reiniciar e atualizar** quando estiver pronto. O aplicativo verifica se há alterações não salvas antes de fechar, instala a atualização e reabre o projeto salvo.
+- O Windows usa instalação silenciosa e pode baixar apenas as diferenças quando o instalador anterior está no cache. O Linux baseado no Debian usa o gerenciador de pacotes do sistema e pode solicitar autorização de administrador.
+
+### es
+
+- Lee las novedades en el idioma de la aplicación. Si la traducción de la versión no está disponible, las notas aparecen en inglés.
+- Descarga las actualizaciones en JumperBlock y elige **Reiniciar y actualizar** cuando quieras. La aplicación comprueba si hay cambios sin guardar antes de cerrarse, instala la actualización y vuelve a abrir el proyecto guardado.
+- Windows usa una instalación silenciosa y puede descargar solo las diferencias si el instalador anterior está en la caché. En Linux basado en Debian se usa el gestor de paquetes del sistema y se puede solicitar autorización de administrador.
+
 ## 1.3.3
 
 - Hover over blocks, inputs, dropdown options, and settings to get a short explanation in your language.
