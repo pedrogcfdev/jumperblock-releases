@@ -2,6 +2,20 @@
 
 See [Downloads and release notes](https://github.com/pedrogcfdev/jumperblock-releases/releases) for published builds.
 
+## 1.4.4
+
+### en-US
+
+- Choose digital and analog pins with labelled constants. JumperBlock checks known pin selections against the selected board before compiling or uploading, and keeps your choices when you switch boards.
+
+### pt-BR
+
+- Escolha pinos digitais e analógicos usando constantes com rótulos. O JumperBlock valida as escolhas conhecidas antes de compilar ou enviar e mantém os pinos selecionados ao trocar de placa.
+
+### es
+
+- Selecciona pines digitales y analógicos con constantes etiquetadas. JumperBlock comprueba las selecciones conocidas antes de compilar o cargar y las conserva al cambiar de placa.
+
 ## 1.4.3
 
 ### en-US
