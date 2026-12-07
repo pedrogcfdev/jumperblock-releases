@@ -2,6 +2,11 @@
 
 See [Downloads and release notes](https://github.com/pedrogcfdev/jumperblock-releases/releases) for published builds.
 
+## 1.3.3
+
+- Hover over blocks, inputs, dropdown options, and settings to get a short explanation in your language.
+- Sensor blocks use shorter names. Tooltips identify supported models and include details such as measurement units.
+
 ## 1.3.2
 
 - The code panel now opens beside the blocks and closes with the same button. Drag the divider to adjust its width while keeping the blocks visible.
