@@ -2,6 +2,23 @@
 
 See [Downloads and release notes](https://github.com/pedrogcfdev/jumperblock-releases/releases) for published builds.
 
+## 1.4.1
+
+### en-US
+
+- The workspace starts with blocks only. Enable **Show Arduino/C++ code** in Preferences to bring back the button for the split view. The choice applies immediately and is saved for future sessions.
+- Code generation, compilation, and board uploads remain available with the code panel hidden.
+
+### pt-BR
+
+- A área de trabalho começa apenas com os blocos. Ative **Exibir código Arduino/C++** nas Preferências para habilitar o botão da visualização dividida. A escolha é aplicada na hora e fica salva entre sessões.
+- A geração de código, a compilação e o envio para a placa continuam disponíveis com o painel de código oculto.
+
+### es
+
+- El área de trabajo empieza solo con bloques. Activa **Mostrar código Arduino/C++** en Preferencias para recuperar el botón de vista dividida. La opción se aplica al instante y se guarda entre sesiones.
+- La generación de código, la compilación y la carga en la placa siguen disponibles con el panel de código oculto.
+
 ## 1.4.0
 
 ### en-US
