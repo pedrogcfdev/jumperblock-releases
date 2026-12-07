@@ -2,6 +2,15 @@
 
 See [Downloads and release notes](https://github.com/pedrogcfdev/jumperblock-releases/releases) for published builds.
 
+## 1.2.3
+
+- Use Roll, Pitch, and Yaw in orientation sensor blocks and explain each option in its tooltip.
+- Correct the BNO055 axis mapping and improve the MPU6050’s relative yaw estimate when the sensor is tilted.
+
+## 1.2.2
+
+- Standardized the ultrasonic sensor block’s pin labels to Trig and Echo in every supported language.
+
 ## 1.2.1
 
 - Added an official home for JumperBlock downloads, release notes, and support.
