@@ -2,6 +2,20 @@
 
 See [Downloads and release notes](https://github.com/pedrogcfdev/jumperblock-releases/releases) for published builds.
 
+## 1.4.2
+
+### en-US
+
+- Export Arduino/C++ files from the button in the code panel while the split view is open. Saving block projects, compiling, and uploading are still available in the workspace.
+
+### pt-BR
+
+- Exporte os arquivos Arduino/C++ pelo botão do painel de código quando a visualização dividida estiver aberta. Salvar projetos em blocos, compilar e enviar para a placa continuam disponíveis na área de trabalho.
+
+### es
+
+- Exporta los archivos Arduino/C++ desde el botón del panel de código cuando la vista dividida esté abierta. Guardar proyectos de bloques, compilar y cargar en la placa sigue disponible en el área de trabajo.
+
 ## 1.4.1
 
 ### en-US
