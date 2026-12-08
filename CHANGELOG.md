@@ -2,6 +2,20 @@
 
 See [Downloads and release notes](https://github.com/pedrogcfdev/jumperblock-releases/releases) for published builds.
 
+## 1.4.10
+
+### en-US
+
+- Drag connected stacks from the minimap without shifting the point you picked up. Nested blocks and linked comments move with the stack, and each completed drag is one Undo step.
+
+### pt-BR
+
+- Arraste pilhas conectadas pelo minimapa sem deslocar o ponto em que você as segurou. Blocos aninhados e comentários vinculados acompanham a pilha, e cada arraste concluído pode ser desfeito em um passo.
+
+### es
+
+- Arrastra pilas conectadas desde el minimapa sin desplazar el punto donde las agarraste. Los bloques anidados y los comentarios vinculados se mueven con la pila, y cada arrastre se puede deshacer en un paso.
+
 ## 1.4.9
 
 ### en-US
