@@ -2,6 +2,23 @@
 
 See [Downloads and release notes](https://github.com/pedrogcfdev/jumperblock-releases/releases) for published builds.
 
+## 1.4.8
+
+### en-US
+
+- Switch between external and inline inputs from a block’s context menu. The project remembers each block’s layout and uses your latest choice for new blocks of that type.
+- Bluetooth ports use shorter labels in the serial port list.
+
+### pt-BR
+
+- Alterne entre entradas externas e incorporadas pelo menu de contexto do bloco. O projeto mantém a disposição de cada bloco e usa a última escolha para novos blocos do mesmo tipo.
+- As portas Bluetooth aparecem com nomes mais curtos na lista de portas seriais.
+
+### es
+
+- Alterna entre entradas externas y en línea desde el menú contextual del bloque. El proyecto conserva la disposición de cada bloque y aplica tu última elección a los bloques nuevos del mismo tipo.
+- Los puertos Bluetooth se muestran con nombres más cortos en la lista de puertos serie.
+
 ## 1.4.7
 
 ### en-US
