@@ -2,6 +2,20 @@
 
 See [Downloads and release notes](https://github.com/pedrogcfdev/jumperblock-releases/releases) for published builds.
 
+## 1.4.11
+
+### en-US
+
+- Improve contrast in block menus, native selectors and interface controls in the Light, Dim and Dark themes.
+
+### pt-BR
+
+- Melhora o contraste nos menus dos blocos, nos seletores e nos controles da interface nos temas Claro, Atenuado e Escuro.
+
+### es
+
+- Mejora el contraste de los menús de bloques, los selectores y los controles de la interfaz en los temas Claro, Tenue y Oscuro.
+
 ## 1.4.10
 
 ### en-US
