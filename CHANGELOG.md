@@ -2,6 +2,23 @@
 
 See [Downloads and release notes](https://github.com/pedrogcfdev/jumperblock-releases/releases) for published builds.
 
+## 1.4.9
+
+### en-US
+
+- Workspace and block comments stay under the cursor while dragging, even when the workspace moves. Each completed drag can be undone or redone in one step and keeps its position when the project is reopened.
+- Comment connector lines appear behind blocks.
+
+### pt-BR
+
+- Comentários do workspace e de blocos acompanham o cursor durante o arraste, mesmo quando a área de trabalho se desloca. Cada movimento concluído pode ser desfeito ou refeito em um passo, e a posição é mantida ao reabrir o projeto.
+- As linhas que ligam os comentários aos blocos passam por trás dos blocos.
+
+### es
+
+- Los comentarios del espacio de trabajo y de los bloques siguen al cursor al arrastrarlos, incluso cuando el espacio de trabajo se desplaza. Cada movimiento completado se puede deshacer o rehacer en un paso, y la posición se conserva al volver a abrir el proyecto.
+- Las líneas que conectan los comentarios con los bloques pasan por detrás de los bloques.
+
 ## 1.4.8
 
 ### en-US
